@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">AndroidPersistence</string>
+
+    <string-array name="avatar_names">
+        <item>Abyssal Hunter</item>
+        <item>Anubis</item>
+        <item>Helios</item>
+        <item>Reaper</item>
+        <item>Ruins</item>
+    </string-array>
+
+</resources>

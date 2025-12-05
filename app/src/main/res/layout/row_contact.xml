@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="80dp"
+    android:padding="8dp">
+
+    <!-- Avatar Image -->
+    <ImageView
+        android:id="@+id/rowAvatar"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_marginEnd="12dp"
+        android:contentDescription="Avatar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+    <!-- Name -->
+    <TextView
+        android:id="@+id/rowName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:ellipsize="end"
+        android:singleLine="true"
+        app:layout_constraintStart_toEndOf="@id/rowAvatar"
+        app:layout_constraintTop_toTopOf="@id/rowAvatar"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Date of Birth -->
+    <TextView
+        android:id="@+id/rowDob"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="@id/rowName"
+        app:layout_constraintTop_toBottomOf="@id/rowName"
+        app:layout_constraintEnd_toEndOf="@id/rowName" />
+
+    <!-- Email -->
+    <TextView
+        android:id="@+id/rowEmail"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="@id/rowName"
+        app:layout_constraintTop_toBottomOf="@id/rowDob"
+        app:layout_constraintEnd_toEndOf="@id/rowName" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
